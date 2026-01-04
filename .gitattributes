@@ -1,0 +1,38 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Consistent Line Endings for Java
+*.java text diff=java
+*.html text diff=html
+*.css text
+*.js text
+*.sql text
+*.xml text
+*.yml text
+*.yaml text
+*.properties text
+*.json text
+*.md text
+
+# Scripts
+mvnw text eol=lf
+gradlew text eol=lf
+mvnw.cmd text eol=crlf
+gradlew.bat text eol=crlf
+
+# Binary files
+*.jar binary
+*.war binary
+*.ear binary
+*.class binary
+*.dll binary
+*.exe binary
+*.so binary
+*.7z binary
+*.gz binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.pdf binary
